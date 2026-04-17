@@ -1,0 +1,15 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="224" fill="#112615"/>
+  <rect x="70" y="70" width="884" height="884" rx="180" fill="url(#bg)"/>
+  <path d="M241 752C274 586 348 462 464 382C540 330 613 263 664 180C722 282 769 405 776 515C783 621 747 709 668 780C601 840 521 873 430 870C341 867 279 828 241 752Z" fill="#D7F985"/>
+  <path d="M652 213C663 326 639 407 583 457C533 501 454 539 367 609C325 642 288 687 257 741C242 666 249 601 277 548C328 447 429 389 499 321C565 257 616 218 652 213Z" fill="#8CCF52"/>
+  <path d="M522 289C575 388 589 463 566 513C544 562 501 621 449 698C430 726 419 759 417 798C368 742 353 683 370 629C395 550 461 503 488 442C510 390 522 339 522 289Z" fill="#225C2A"/>
+  <circle cx="735" cy="296" r="84" fill="#F7FBE7" fill-opacity="0.13"/>
+  <defs>
+    <linearGradient id="bg" x1="166" y1="96" x2="857" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#214A28"/>
+      <stop offset="1" stop-color="#0A160C"/>
+    </linearGradient>
+  </defs>
+</svg>
+

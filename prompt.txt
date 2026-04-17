@@ -1,0 +1,30 @@
+Project Prompt:
+Build a lightweight macOS menu bar app using Tauri v2 (with Svelte or React + TypeScript frontend) called TouchGrass Timer (or GrassPomo / EcoPomo). Package it as a clean .dmg installer.
+Concept: Pomodoro timer for devs that forces “touch grass” breaks to reduce screen time / AI usage and save the planet. Ties directly into the DEV.to “Build for the Planet” weekend challenge.
+Core Features:
+
+Menu bar / status item icon that shows live timer (25/50 min work | 5/15 min break)
+Clickable popover window with timer controls, stats, and funny memes
+On break start: “Go touch grass!” notification + verification using system idle detection (no mouse/keyboard activity)
+Optional webcam/photo check for extra fun (mock or simple Gemini Vision if wanted)
+Tracks total “grass touched” time and displays estimated CO₂ saved
+History section (new tab or view inside the popover):
+List view of past sessions (date, break duration, verified status, CO₂ saved per session)
+Charts view (simple bar/line charts showing weekly grass time, streaks, and cumulative planet impact)
+
+Simple dashboard: streaks, weekly impact summary, daily eco-tips
+Launch at login option
+
+Requirements:
+
+Keep everything local-only (no backend/server) — use Tauri’s built-in store or a lightweight local JSON/SQLite for persisting session history
+Earthy green/dark theme with subtle grass animations and memes
+Use Tauri’s system tray / menu bar capabilities for native macOS feel
+Provide:
+Full project structure and key files (tauri.conf.json, src-tauri/, frontend setup)
+Idle detection implementation (Rust side or plugin)
+Exact build commands for .dmg (including any config for background, icon, etc.)
+Step-by-step packaging instructions so it produces a professional drag-to-Applications DMG
+
+
+Make it simple enough to build over a weekend, performant (tiny app size), and ready for the DEV.to submission.
